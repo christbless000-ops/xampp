@@ -1,0 +1,9 @@
+# Keep the app in source control, not the local XAMPP installation.
+/*
+!/README.md
+!/.gitignore
+!/htdocs/
+/htdocs/*
+!/htdocs/mgdcbvaservices/
+!/htdocs/wordpress-pages/
+!/htdocs/wordpress-pages/**
